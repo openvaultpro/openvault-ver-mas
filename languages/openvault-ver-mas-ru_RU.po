@@ -1,0 +1,17 @@
+# Translation of OpenVault Ver Más into ru_RU.
+# Copyright (C) 1.2.0 OpenVault.
+msgid ""
+msgstr ""
+"Project-Id-Version: OpenVault Ver Más 1.2.0\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: openvault-ver-mas\n"
+
+msgid "Ver más..."
+msgstr "Читать далее..."
+
+msgid "Ver menos"
+msgstr "Свернуть"
+

@@ -26,6 +26,8 @@ Features:
 
 All settings live in *Settings > OpenVault Ver Más*.
 
+**[Try it live](https://openvault.pro/plugins/openvault-ver-mas?utm_source=github&utm_medium=readme&utm_campaign=read-more#rm-demo)**: a text with several paragraphs and a single paragraph split with two line breaks.
+
 ## Installation
 
 1. Upload the `openvault-ver-mas` folder to `/wp-content/plugins/`, or install it from the Plugins screen.

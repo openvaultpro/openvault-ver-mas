@@ -2,7 +2,7 @@
 
 # OpenVault Ver Más
 
-![Version](https://img.shields.io/badge/version-1.5.1-c8ff3e) ![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-21759b) ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777bb4) ![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)
+![Version](https://img.shields.io/badge/version-1.5.2-c8ff3e) ![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-21759b) ![PHP](https://img.shields.io/badge/PHP-7.4%2B-777bb4) ![License](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)
 
 Adds a "Read more" button after the first paragraph of Elementor widgets with the "more" class and hides the rest until clicked.
 
@@ -25,6 +25,8 @@ Features:
 * Bundled translations: Catalan, German, English, French, Italian, Japanese, Dutch, Portuguese, Russian and Simplified Chinese.
 
 All settings live in *Settings > OpenVault Ver Más*.
+
+**[Try it live](https://openvault.pro/plugins/openvault-ver-mas?utm_source=github&utm_medium=readme&utm_campaign=read-more#rm-demo)**: a text with several paragraphs and a single paragraph split with two line breaks.
 
 ## Installation
 

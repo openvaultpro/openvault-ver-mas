@@ -1,4 +1,4 @@
-/* OpenVault Ver Más */
+/* OpenVault Read More */
 
 :root {
 	--ovm-color: #7ED321;
@@ -28,6 +28,22 @@
 }
 
 .e-atomic-element > .ovm-rest.ovm-revealed > * {
+	animation: ovm-fade 0.3s ease;
+}
+
+/* Lines mode: the cut copy and the full text are wrappers without a box of
+   their own, so the content keeps the container's layout (flex gap, margins). */
+.ovm-clamp,
+.ovm-full {
+	display: contents;
+}
+
+.ovm-clamp[hidden],
+.ovm-full[hidden] {
+	display: none;
+}
+
+.ovm-full.ovm-revealed > * {
 	animation: ovm-fade 0.3s ease;
 }
 
@@ -89,13 +105,9 @@ button.ovm-toggle:focus-visible,
 	border: 0;
 }
 
-/* When the button has been moved to the end of the revealed content. */
-.ovm-toggle.ovm-toggle--less {
-	margin-left: 0;
-}
-
 @media (prefers-reduced-motion: reduce) {
 	.ovm-rest.ovm-revealed,
+	.ovm-full.ovm-revealed > *,
 	.e-atomic-element > .ovm-rest.ovm-revealed > * { animation: none; }
 	.ovm-toggle { transition: none; }
 }

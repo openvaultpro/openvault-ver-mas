@@ -24,6 +24,8 @@
 .ov-suite .button-primary:focus { box-shadow: 0 0 0 1px #fff, 0 0 0 3px #4d7c0f; }
 .ov-suite .button:not(.button-primary):hover { border-color: #4d7c0f; color: #3f6212; }
 .ov-suite input:focus, .ov-suite select:focus, .ov-suite textarea:focus { border-color: #4d7c0f; box-shadow: 0 0 0 1px #4d7c0f; }
-.ov-suite input[type=checkbox]:checked::before { content: url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2020%2020%27%3E%3Cpath%20d%3D%27M14.83%204.89l1.34.94-5.81%208.38H9.02L5.78%209.67l1.34-1.25%202.57%202.4z%27%20fill%3D%27%234d7c0f%27%2F%3E%3C%2Fsvg%3E"); }
-.ov-suite input[type=radio]:checked::before { background-color: #4d7c0f; }
+.ov-suite input[type=checkbox]:checked,
+.ov-suite input[type=radio]:checked { background: #4d7c0f; border-color: #4d7c0f; }
+.ov-suite input[type=checkbox]:checked::before { content: url("data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2020%2020%27%3E%3Cpath%20d%3D%27M14.83%204.89l1.34.94-5.81%208.38H9.02L5.78%209.67l1.34-1.25%202.57%202.4z%27%20fill%3D%27%23ffffff%27%2F%3E%3C%2Fsvg%3E"); }
+.ov-suite input[type=radio]:checked::before { background-color: #fff; }
 .ov-suite .nav-tab-active, .ov-suite .nav-tab-active:hover { border-bottom-color: #f0f0f1; color: #16181d; box-shadow: inset 0 3px 0 #4d7c0f; }

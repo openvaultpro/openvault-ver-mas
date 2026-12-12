@@ -1,0 +1,7 @@
+.ovm-color-field, .ovm-text_color-field, .ovm-text_color_hover-field { display: none; }
+.ovm-color-field.is-active, .ovm-text_color-field.is-active, .ovm-text_color_hover-field.is-active { display: block; }
+.ovm-row-underline.is-disabled { opacity: 0.4; pointer-events: none; }
+.ovm-global-swatch {
+	display: inline-block; width: 14px; height: 14px; border-radius: 50%;
+	vertical-align: middle; margin-right: 6px; border: 1px solid rgba(0,0,0,0.15);
+}
